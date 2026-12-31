@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>聖誕水晶球 Blender 教學</title>
+<meta name="claude:search" content="用 Blender 製作聖誕水晶球的繁體中文簡報式教學，一步一頁。從八隻小動物、聖誕樹、底座、玻璃球殼到下雪動畫、燈光與輸出，附操作截圖。可用方向鍵翻頁、用目錄跳章節，每章有自己的底色。Snow globe tutorial slides.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="deck" tabindex="0" aria-label="教學簡報">
+  <section class="slide cover" id="start">
+    <img src="cover.jpg" alt="木桌上的聖誕水晶球，裡面有八隻小動物、聖誕樹和飄雪">
+    <div>
+      <h1>聖誕水晶球<br>Blender 教學</h1>
+      <p>從一顆球開始，做出八隻小動物、聖誕樹，和一場留在玻璃裡的雪。</p>
+      <button class="go" id="begin">開始製作</button>
+      <small>使用 Blender 5.2、macOS。按左右方向鍵翻頁，點截圖可以放大。</small>
+    </div>
+  </section>
+</main>
+<nav id="bar" aria-label="簡報控制">
+  <button id="menu" aria-haspopup="dialog">目錄</button>
+  <span id="where" aria-live="polite"></span>
+  <button id="prev" aria-label="上一頁">上一頁</button>
+  <button id="next" aria-label="下一頁">下一頁</button>
+  <i id="prog"></i>
+</nav>
+<dialog id="toc" aria-label="目錄"><header><h2>目錄</h2><button data-close>關閉</button></header><div id="list"></div></dialog>
+<dialog id="zoom" aria-label="放大截圖"><button data-close>關閉</button><img alt=""></dialog>
+<noscript>這份教學需要開啟 JavaScript 才能顯示。</noscript>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
